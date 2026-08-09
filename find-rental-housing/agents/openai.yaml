@@ -1,4 +1,4 @@
 interface:
-  display_name: "Find Rental Housing"
-  short_description: "Search, compare, contact, and track rentals."
-  default_prompt: "Use $find-rental-housing to help me search for, compare, and contact rental properties in any country."
+  display_name: "Find US Rental Housing"
+  short_description: "Find US rentals and arrange remote tours."
+  default_prompt: "Use $find-rental-housing to find US rentals, contact a verified property representative, and arrange a remote video tour."

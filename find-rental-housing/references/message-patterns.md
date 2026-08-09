@@ -8,7 +8,7 @@ Adapt these patterns rather than sending them verbatim. Use the recipient's lang
 
 Hello [name or leasing team],
 
-I am interested in [property and unit/listing URL] for a move around [date]. Could you confirm whether it is still available and the full recurring monthly cost, required move-in charges, lease term, and application requirements?
+I am interested in [property and unit/listing URL] for a move around [date]. Could you confirm whether it is still available, the full recurring monthly cost, disclosed move-in charges, and the available lease term? I would also like to arrange a live video tour or receive a recent recorded walkthrough of the unit.
 
 I am currently in [country/time zone] and prefer to communicate by [email/service] because [optional: I cannot place international calls].
 
@@ -19,7 +19,7 @@ Thank you,
 
 Hello [name or leasing team],
 
-I am interested in [property/unit], but I am currently outside [destination]. Would it be possible to arrange a live video tour using a service we both have, or receive a recent recorded walkthrough?
+I am interested in [property/unit], but I cannot tour it in person right now. Would it be possible to arrange a live video tour using a service we both have, or receive a recent recorded walkthrough of the exact unit? If only a model unit is available, please identify it clearly.
 
 For a live tour, I am available at:
 
