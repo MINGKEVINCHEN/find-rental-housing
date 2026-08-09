@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Rental Housing"
+  short_description: "Search, compare, contact, and track rentals."
+  default_prompt: "Use $find-rental-housing to help me search for, compare, and contact rental properties in any country."
