@@ -1,41 +1,45 @@
-# Search and verification
+# US search and verification
 
-## Source order
+## Search sources
 
-Prefer, in order:
+Use multiple sources when practical:
 
-1. The official property, owner, licensed agent, or management site
-2. A current listing page that identifies the exact unit and responsible party
-3. A reputable marketplace profile
-4. Search snippets or directories only as leads to verify elsewhere
+1. Zillow
+2. Apartments.com
+3. HotPads
+4. Official property, landlord, brokerage, or management websites
+5. Other reputable rental sources relevant to the market
+6. Any source or listing URL supplied by the user
 
-Open the live source. Record its URL and the date checked. Cross-check material conflicts and report them rather than choosing silently.
+These are starting points, not endorsements or exclusive requirements. Access may vary by environment, geography, sign-in state, or anti-automation controls. Never bypass access controls. If a preferred source is unavailable, say so and continue with accessible sources.
 
-## Listing identity and duplicates
+Treat user-provided and marketplace pages as leads. Prefer the official property or management source to verify contact details and material facts. Do not treat search snippets as current listing evidence.
 
-Match candidates using the normalized address, property name, unit, floor plan, photos, manager, price, and availability. Keep separate units separate. Consolidate duplicate advertisements while preserving all useful source URLs.
+## Identify the exact listing
 
-## Facts to collect
+Match the normalized street address, property name, unit number, floor plan, photos, manager, price, and availability. Keep different units separate. Consolidate duplicates while retaining useful source URLs and noting conflicts.
 
-Collect only what matters to the user's brief, including:
+Record the source and date checked. Collect relevant fields:
 
-- listing currency, base rent, required recurring charges, utilities, taxes, commissions, deposits, application charges, and concessions
-- lease term, availability, housing type, size and measurement unit, furnishings, accessibility, pets, parking, and amenities
-- application eligibility, guarantor options, income or identity requirements, remote signing, and accepted payment methods
-- official website, email, contact form, telephone number, and advertised messaging services
+- base monthly rent and stated mandatory recurring fees
+- concessions and their conditions
+- availability and move-in date
+- lease term
+- bedrooms, bathrooms, and square footage
+- parking, utilities, pets, laundry, furnishings, accessibility, and user priorities
+- disclosed application fee, deposit, or move-in charges for comparison only
+- property website and verified contact channels
 
-Label each important field `Verified`, `Claimed by listing/recipient`, `Estimated`, `Conflicting`, or `Unknown` when the distinction matters. Do not treat a contact form's email-entry field as the property's email address.
+Label material facts `Verified`, `Claimed by listing`, `Conflicting`, or `Unknown`. Missing evidence is not a match. Do not infer that a contact form's email-entry field is the property's email address.
 
-## International contact discovery
+## Verify property contacts
 
-Prefer contact details published by the official property or manager. Preserve the displayed phone number and, when the country is known, also present an international dialing form beginning with `+` and the country calling code. Do not guess a country code or remove a meaningful trunk prefix without verifying the numbering convention.
+Prefer a telephone number, email address, or contact form published on the official property, management, brokerage, or agent site. Cross-check names and numbers against the listing when possible.
 
-State whether a number is advertised for voice, SMS, WhatsApp, or another service; do not infer messaging support merely because it is a mobile number. Include office hours and their time zone when published.
+When only a marketplace relay or form is available, use it but record that the recipient identity remains marketplace-mediated until a response can be corroborated. Never construct an email address from a person's name or domain.
 
-If direct contact is unavailable, provide the official contact page and a copy-ready message. Never synthesize an email address from a domain or employee name.
+For renters outside the US, preserve the displayed number and add the `+1` international form only after confirming it is a US or NANP number. State whether voice or SMS support is actually advertised.
 
-## Local conventions
+## Time-sensitive facts
 
-Interpret local terminology cautiously: advertised rent periods, deposits, agency commissions, floor-area units, bedroom counting, guarantors, tenant screening, and included appliances vary by market. Verify unfamiliar terms from authoritative local sources. Avoid presenting general market practice as law.
-
-For currency conversions, retain the original amount, label the conversion approximate, and cite the exchange-rate source and date.
+Treat price, fees, concessions, and availability as time-sensitive. Ask the representative to reconfirm material facts during outreach. Do not present general US rental customs as law; state and verify jurisdiction-specific claims when they matter.

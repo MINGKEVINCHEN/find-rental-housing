@@ -6,7 +6,11 @@ Increase caution when the contact refuses reasonable verification, pressures imm
 
 Remote viewing and identity documents can be fabricated. A listing on a reputable marketplace, possession of keys, a video call, or a professional-looking website is not proof by itself.
 
-## Verification before high-impact actions
+## Out-of-scope high-impact actions
+
+Application submission, screening, document upload, fees, deposits, payments, and lease execution are outside the default skill workflow. Do not start them merely because a property representative requests them. Continue only when the user explicitly asks to expand the scope.
+
+## Verification before separately requested high-impact actions
 
 Before an application, deposit, payment, or signature:
 

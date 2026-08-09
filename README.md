@@ -1,45 +1,36 @@
-# Find Rental Housing
+# Find US Rental Housing
 
-`find-rental-housing` is a reusable Codex skill for researching, comparing, contacting, and tracking long-term rental housing across countries.
+`find-rental-housing` is a Codex skill for finding long-term rentals in the United States, reaching a verified property representative, and obtaining a recorded video tour or scheduling a live video-call tour.
 
-It helps renters work across languages, currencies, time zones, local rental conventions, and communication barriers. The skill keeps consequential actions—such as sending a message, submitting an application, uploading documents, or paying a deposit—under the user's control.
+Its default workflow ends at the successful tour handoff. It does not manage applications, document uploads, screening, deposits, payments, or lease execution unless the user explicitly requests a separate expansion of scope.
 
-## What it can do
+## What it does
 
-- Gather hard requirements and preferences for apartments, rooms, houses, and other rentals
-- Research live listings and verify important details against official sources
-- Compare rent, mandatory fees, deposits, commissions, utilities, and move-in costs
-- Find official phone numbers, email addresses, contact forms, and advertised messaging channels
-- Format verified telephone numbers for international dialing
-- Draft email, SMS, contact-form, and messaging-app inquiries
-- Help users who cannot place international calls request a written reply or internet call
-- Request live or recorded video tours using a mutually available service
-- Coordinate tour times across time zones
-- Track listings, outreach, replies, tours, and applications
-- Flag missing evidence, source conflicts, privacy risks, and common rental-scam warning signs
+- Gather hard requirements and preferences for US apartments and other long-term rentals
+- Search Zillow, Apartments.com, HotPads, official property sites, and sources supplied by the user
+- Open live listings, identify exact units, consolidate duplicates, and flag source conflicts
+- Compare rent, mandatory recurring fees, disclosed move-in costs, concessions, availability, and renter priorities
+- Find official property, manager, brokerage, agent, or landlord contact channels
+- Draft and, after approval, send email, marketplace, contact-form, SMS, or call-request messages
+- Corroborate that a respondent is associated with the advertised property
+- Request a recent recorded walkthrough or arrange a live video tour
+- Coordinate video-call dates, time zones, platforms, and joining details
+- Track outreach until the recorded tour arrives or the live tour is confirmed
 
 ## Install with Codex
 
-Ask Codex to install the skill from this repository:
+Ask Codex:
 
 ```text
 Use $skill-installer to install the find-rental-housing skill from
 https://github.com/MINGKEVINCHEN/find-rental-housing/tree/main/find-rental-housing
 ```
 
-The installer places the skill in your personal Codex skills directory. It becomes available on your next turn.
+The skill becomes available on your next turn.
 
 ## Manual installation
 
-Clone this repository and copy the `find-rental-housing` directory into your Codex skills directory as `find-rental-housing`.
-
-Typical destination:
-
-```text
-~/.codex/skills/find-rental-housing
-```
-
-The installed directory should contain `SKILL.md` directly:
+Copy the repository's `find-rental-housing` directory into your personal Codex skills directory so that this path exists:
 
 ```text
 ~/.codex/skills/find-rental-housing/SKILL.md
@@ -47,68 +38,74 @@ The installed directory should contain `SKILL.md` directly:
 
 Start a new Codex turn after installation.
 
-## Use the skill
+## Example requests
 
-Invoke it explicitly with `$find-rental-housing`, or ask Codex for a rental-search task that matches its description.
-
-### Research only
+### Search and compare
 
 ```text
-Use $find-rental-housing to find five furnished studios in Lisbon under
-EUR 1,500 per month. I need a six-month lease starting October 1.
-Research only—do not contact anyone.
+Use $find-rental-housing to find five studios in Chicago under $1,800 with
+parking. Search Zillow, Apartments.com, and HotPads. Research only for now.
 ```
 
-### Compare listings
+### Use a source supplied by the renter
 
 ```text
-Use $find-rental-housing to compare these three listings. Show the full
-recurring cost, move-in costs, commute tradeoffs, and anything that still
-needs verification.
+Use $find-rental-housing to evaluate this listing along with comparable
+apartments nearby. Verify the property and contact information using official
+sources before recommending outreach: [listing URL]
 ```
 
-### Draft an international inquiry
+### Draft contact without sending
 
 ```text
-Use $find-rental-housing to find the official contact for this property and
-draft an email asking about availability and total fees. I am in Shanghai and
-cannot make international phone calls. Do not send the email yet.
+Use $find-rental-housing to find the official manager for this apartment and
+draft a message asking whether it is available and whether they offer a live
+or recorded video tour. Do not send anything yet.
 ```
 
-### Request a remote tour
+### Contact and arrange a tour
 
 ```text
-Use $find-rental-housing to draft a message requesting a live video tour or
-recent recorded walkthrough. Offer two suitable times in both Tokyo and
-London time, and ask which video platform the manager supports.
+Use $find-rental-housing to contact the selected properties after showing me
+each final message for approval. Verify the respondent's affiliation and stop
+after we receive a recorded walkthrough or confirm a live video-tour time.
 ```
 
-### Track a search
+### Renter outside the US
 
 ```text
-Use $find-rental-housing to create a tracker for my apartment search in
-Toronto. Record verified contacts, listing currency, mandatory fees, contact
-status, and video-tour availability.
+Use $find-rental-housing to contact this Seattle property. I am in Shanghai
+and cannot make US phone calls. Ask for a written reply and offer video-tour
+times in both Pacific Time and China Standard Time.
 ```
 
-## How authorization works
+## Workflow endpoint
 
-The skill distinguishes research and drafting from external actions. By default, it will not:
+The default workflow is complete only when:
 
-- send or submit a message
-- apply for a property
-- upload identity, income, or immigration documents
-- solve a CAPTCHA
-- pay a fee or deposit
-- accept terms or sign a lease
+1. The contact is reasonably corroborated as the agency, manager, agent, or landlord responsible for the property; and
+2. The renter receives a usable recorded tour or a live video appointment is confirmed with the date, time, time zones, platform, and access details.
 
-Codex should obtain explicit approval for the exact higher-impact action and report success only after observing a confirmation signal.
+The skill then summarizes the supporting evidence and tour details and stops.
 
-## Tool availability
+## Authorization boundaries
 
-The skill does not require a specific marketplace, browser, email provider, spreadsheet service, model, or communication platform. It uses capabilities available in the current Codex environment and falls back to verified contact information plus copy-ready text when direct sending is unavailable.
+Research and drafting do not authorize external actions. Codex should obtain approval before sending or submitting a message and report success only after observing confirmation.
 
-Live listing research and time-sensitive verification require appropriate web or browser access. Sending email, editing a connected tracker, or monitoring replies requires the corresponding authorized tool or connector.
+The following are outside the default workflow:
+
+- rental or tenant-screening applications
+- identity, income, employment, immigration, or banking documents
+- application fees, holding deposits, security deposits, or other payments
+- lease review, acceptance, or signature
+
+Codex should handle any of these only when the user explicitly requests the additional task. A request from a property contact does not itself expand the user's authorization.
+
+## Tools and sources
+
+Zillow, Apartments.com, and HotPads are preferred search starting points when accessible. The skill also uses official property and management sites, other relevant US rental sources, and any source supplied by the user. These sources are not endorsements, and listing access can depend on geography, authentication, and anti-automation controls.
+
+The skill does not require a particular browser, email provider, model, spreadsheet service, or video platform. It uses authorized capabilities available in the current Codex environment. If direct sending is unavailable, it provides verified contact information and copy-ready text.
 
 ## Repository structure
 
@@ -125,8 +122,8 @@ find-rental-housing/
     `-- tracker-schema.md
 ```
 
-`agents/openai.yaml` contains Codex interface metadata. It does not restrict which agent, model, marketplace, or communication provider may be used.
+`agents/openai.yaml` contains Codex interface metadata. It does not restrict the agent, model, browser, listing source, or communication provider.
 
-## Important limitations
+## Safety limitations
 
-Rental prices, fees, availability, exchange rates, and local rules can change quickly. A listing, professional-looking website, or video tour does not prove that a property or contact is legitimate. Verify high-impact legal and payment decisions through current authoritative local sources and appropriate professionals.
+Rental prices, fees, concessions, and availability can change quickly. A listing, professional-looking website, marketplace account, email signature, or video call does not prove legitimacy. The skill reports verification evidence and unresolved uncertainty rather than guaranteeing that a person or listing is genuine.
